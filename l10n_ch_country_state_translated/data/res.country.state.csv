@@ -1,0 +1,27 @@
+id,name,name@fr,name@it
+base.state_ch_zh,Zürich,Zurich,Zurigo
+base.state_ch_be,Bern,Berne,Berna
+base.state_ch_lu,Luzern,Lucerne,Lucerna
+base.state_ch_ur,Uri,,
+base.state_ch_sz,Schwyz,Schwytz,Svitto
+base.state_ch_ow,Obwalden,Obwald,Obvaldo
+base.state_ch_nw,Nidwalden,Nidwald,Nidvaldo
+base.state_ch_gl,Glarus,Glaris,Glanora
+base.state_ch_zg,Zug,Zoug,Zugo
+base.state_ch_fr,Freiburg,Fribourg,Friburgo
+base.state_ch_so,Solothurn,Soleure,Soletta
+base.state_ch_bs,Basel-Stadt,Bâle-Ville,Basilea-Città
+base.state_ch_bl,Basel-Landschaft,Bâle-Campagne,Basilea-Campagna
+base.state_ch_sh,Schaffhausen,Schaffhouse,Sciaffusa
+base.state_ch_ar,Appenzell Ausserrhoden,Appenzell Rhodes-Extérieures,Appenzello Esterno
+base.state_ch_ai,Appenzell Innerrhoden,Appenzell Rhodes-Intérieures,Appenzello Interno
+base.state_ch_sg,St. Gallen,Saint-Gall,San Gallo
+base.state_ch_gr,Graubünden,Grisons,Grigioni
+base.state_ch_ag,Aargau,Argovie,Argovia
+base.state_ch_tg,Thurgau,Thurgovie,Turgovia
+base.state_ch_ti,Tessin,,Ticino
+base.state_ch_vd,Waadt,Vaud,Vaud
+base.state_ch_vs,Wallis,Valais,Vallese
+base.state_ch_ne,Neuenburg,Neuchâtel,Neuchâtel
+base.state_ch_ge,Genf,Genève,Ginevra
+base.state_ch_ju,Jura,,Giura
