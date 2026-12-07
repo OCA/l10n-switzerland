@@ -24,6 +24,7 @@ addon | version | maintainers | summary
 --- | --- | --- | ---
 [account_invoice_export_yellowbill](account_invoice_export_yellowbill/) | 19.0.1.0.0 |  | Generate the eBill YellowBill (ybInvoice) XML for an invoice
 [ebill_postfinance](ebill_postfinance/) | 19.0.1.0.0 | <a href='https://github.com/TDu'><img src='https://github.com/TDu.png' width='32' height='32' style='border-radius:50%;' alt='TDu'/></a> | Postfinance eBill integration
+[l10n_ch_country_state_translated](l10n_ch_country_state_translated/) | 19.0.1.0.0 | <a href='https://github.com/ivantodorovich'><img src='https://github.com/ivantodorovich.png' width='32' height='32' style='border-radius:50%;' alt='ivantodorovich'/></a> | One translated state per canton instead of one per language
 
 [//]: # (end addons)
 

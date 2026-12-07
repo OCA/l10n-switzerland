@@ -1,9 +1,10 @@
 [project]
 name = "odoo-addons-oca-l10n-switzerland"
-version = "19.0.20261028.0"
+version = "19.0.20261207.0"
 dependencies = [
     "odoo-addon-account_invoice_export_yellowbill==19.0.*",
     "odoo-addon-ebill_postfinance==19.0.*",
+    "odoo-addon-l10n_ch_country_state_translated==19.0.*",
 ]
 classifiers=[
     "Programming Language :: Python",
